@@ -1,0 +1,11 @@
+[project]
+name = "aefs-duckdb-etl"
+version = "0.1.0"
+description = "DuckDB warehouse schema, row quality checks, and idempotent monthly ETL for AEFS service requests."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-v"
